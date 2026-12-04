@@ -10,11 +10,14 @@ venv/
 *.db
 *.sqlite
 *.sqlite3
+.pytest_cache/
+**/.pytest_cache/
 
 # Frontend
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
 *.local
 
 # Data & Uploads (never commit private datasets or production databases)

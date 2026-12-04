@@ -1,0 +1,15 @@
+backend/venv
+venv
+frontend/node_modules
+*.db
+*.sqlite
+*.sqlite3
+backend/tests
+backend/.pytest_cache
+__pycache__
+*.pyc
+.env
+data/uploads/*
+!data/uploads/.gitkeep
+reports/*.pdf
+!reports/.gitkeep
